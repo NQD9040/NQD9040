@@ -93,14 +93,8 @@ Building backend services with a focus on maintainability, structured architectu
 
 ## Let's Connect
 
-<p align="center">
-  <a href="mailto:quocdoanhngo22@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/ngo-quoc-doanh-699a03365/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
+- **Email:** quocdoanhngo22@gmail.com
+- **LinkedIn:** [linkedin.com/in/ngo-quoc-doanh-699a03365](https://www.linkedin.com/in/ngo-quoc-doanh-699a03365/)
 
 <p align="center">
   <i>"Keep building. Keep learning. Keep improving."</i>
